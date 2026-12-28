@@ -1,7 +1,7 @@
 {
-  "name": "Absensi Jaga UGD",
-  "short_name": "Absen Jaga UGD",
-  "description": "Aplikasi Absensi Jaga Shift UGD Perawat & Bidan",
+  "name": "Jadwal Jaga UGD",
+  "short_name": "Jadwal Jaga UGD",
+  "description": "Aplikasi Jaga Jaga Shift UGD Perawat",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
